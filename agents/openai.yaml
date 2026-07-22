@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Checklist"
+  short_description: "Run safe release gates and post-deploy verification"
+  default_prompt: "Use $release-checklist to run a read-only release preflight for this project."
